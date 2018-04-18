@@ -17,7 +17,7 @@ En este caso deberás sacrificar una de las dos fuentes (Odoo o Wubook). Si sacr
 - Verifica que no tienes ninguna habitación creada en wubook
 
 En definitiva, limpia tu cuenta de wubook. Una vez limpia inicia la instalación del módulo y omite el 'Paso B'. Dirígete a la configuración de Wubook y usa el botón "resync".
-El botón "resync" creará los planes que tengas en Odoo en Wubook y asignará el nuevo id generado, marcara para subir todos los valores de los planes y disponibilidad con fecha a futuro, rehabilitará las notificaciones push, subirá las habitaciones virtuales y les asignará el nuevo id de Wubook además de una nueva secuencia, **prondrá todas las reservas como "normales" (las reservas quedarán 'desenganchadas' de Wubook)**, trae de nuevo la información de los 'channels' y reinicia las incidencias (las marca como leídas).
+El botón "resync" creará los planes que tengas en Odoo en Wubook y asignará el nuevo id generado, marcara para subir todos los valores de los planes y disponibilidad con fecha a futuro, rehabilitará las notificaciones push, subirá las habitaciones virtuales y les asignará el nuevo id de Wubook además de una nueva secuencia, **pondrá todas las reservas como "normales" (las reservas quedarán 'desenganchadas' de Wubook)**, trae de nuevo la información de los 'channels' y reinicia las incidencias (las marca como leídas).
 
 Como se omitió el 'Paso B', se tiene que configurar manualmente el modulo en la pantalla correspondiente.
 
